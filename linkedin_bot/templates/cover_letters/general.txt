@@ -1,0 +1,14 @@
+{today_date}
+
+Hiring Manager
+{company_name}
+
+{personalized_opening}
+
+My experience spans {custom_skills} and cross-functional collaboration to deliver measurable impact. I value clarity, ownership, and continuous improvement, and I am effective in remote environments.
+
+I would be happy to discuss how I can contribute to {company_name} as {job_title}.
+
+Best regards,
+{full_name}
+{email} | {phone}

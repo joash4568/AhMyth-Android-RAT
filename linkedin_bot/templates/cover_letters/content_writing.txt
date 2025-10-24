@@ -1,0 +1,14 @@
+{today_date}
+
+Hiring Manager
+{company_name}
+
+{personalized_opening}
+
+I specialize in transforming complex ideas into clear, engaging copy across blogs, product pages, and documentation. My toolkit includes research, style guide adherence, and SEO-conscious editing, with emphasis on quality and consistency.
+
+I thrive in remote, async workflows and am comfortable meeting targets without sacrificing voice or accuracy. I would welcome the chance to contribute to {company_name} as {job_title}.
+
+Warm regards,
+{full_name}
+{email} | {phone}

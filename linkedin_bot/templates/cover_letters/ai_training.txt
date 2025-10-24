@@ -1,0 +1,16 @@
+{today_date}
+
+Hiring Manager
+{company_name}
+
+{personalized_opening}
+
+My background combines {custom_skills} with hands-on experience delivering high-quality results. I have collaborated across teams to build reliable, human-evaluated datasets and training pipelines that improve model performance and safety.
+
+I am comfortable working asynchronously in remote environments, balancing quality with throughput while following detailed guidelines. I am confident my approach to careful instruction following and quality assurance would help {company_name} deliver excellent outcomes.
+
+Thank you for your time and consideration.
+
+Sincerely,
+{full_name}
+{email} | {phone}
